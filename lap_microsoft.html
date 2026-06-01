@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microsoft Surface - Askarindo Integrasi Group</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="logoaskarindo1-removebg-preview.png">
+    <link href="https://fonts.bunny.net/css?family=montserrat:300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/globals.css">
+    <link rel="stylesheet" href="assets/css/product-detail.css">
+</head>
+<body>
+    <div id="animated-bg"></div>
+    <div id="particles"></div>
+
+    <header></header>
+
+    <section class="detail-hero">
+        <div class="breadcrumb">
+            <a href="produk.html">Produk</a>
+            <i class="fas fa-chevron-right chev"></i>
+            <a href="produk.html#katalog">IT &amp; Computing</a>
+            <i class="fas fa-chevron-right chev"></i>
+            <span>Microsoft Surface</span>
+        </div>
+    </section>
+
+    <div class="product-detail">
+        <div class="slider-wrap">
+            <div class="slider-viewport" id="sliderViewport">
+                <button class="slider-btn prev" id="btnPrev"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-track" id="sliderTrack">
+                    <div class="slide"><img src="https://via.placeholder.com/600x400?text=Microsoft+Surface" alt="Microsoft Surface"></div>
+                    <div class="slide"><img src="https://via.placeholder.com/600x400?text=Surface+Pro" alt="Surface Pro"></div>
+                    <div class="slide"><img src="https://via.placeholder.com/600x400?text=Surface+Laptop" alt="Surface Laptop"></div>
+                </div>
+                <button class="slider-btn next" id="btnNext"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="slider-dots" id="sliderDots"></div>
+        </div>
+
+        <div class="product-info">
+            <div class="prod-eyebrow"><i class="fas fa-tablet-alt"></i> IT &amp; Computing · Premium Device</div>
+            <h1>Microsoft Surface Series</h1>
+            <p class="tagline">Perangkat 2-in-1 premium dari Microsoft untuk mobilitas dan produktivitas tanpa batas.</p>
+
+            <div class="feature-pills">
+                <span class="fpill"><i class="fas fa-mobile-alt"></i> Surface Pro</span>
+                <span class="fpill"><i class="fas fa-laptop"></i> Surface Laptop</span>
+                <span class="fpill"><i class="fas fa-sync-alt"></i> 2-in-1 Design</span>
+                <span class="fpill"><i class="fab fa-microsoft"></i> Windows 11</span>
+                <span class="fpill"><i class="fas fa-gem"></i> Premium Build</span>
+            </div>
+
+            <div class="spec-accordion">
+                <div class="spec-group">
+                    <button class="spec-group-header active" onclick="toggleGroup(this)">
+                        <span class="spec-group-icon"><i class="fas fa-microchip"></i></span>
+                        <span class="spec-group-title">Prosesor &amp; Memori</span>
+                        <i class="fas fa-chevron-down spec-chevron"></i>
+                    </button>
+                    <div class="spec-group-body open">
+                        <div class="spec-item"><span class="spec-label">Prosesor</span><span class="spec-value">Intel Core i5 / i7 Gen 12+ (Evo)</span></div>
+                        <div class="spec-item"><span class="spec-label">RAM</span><span class="spec-value">8 GB – 32 GB LPDDR5</span></div>
+                        <div class="spec-item"><span class="spec-label">GPU</span><span class="spec-value">Intel Iris Xe Graphics</span></div>
+                    </div>
+                </div>
+
+                <div class="spec-group">
+                    <button class="spec-group-header" onclick="toggleGroup(this)">
+                        <span class="spec-group-icon"><i class="fas fa-database"></i></span>
+                        <span class="spec-group-title">Penyimpanan &amp; Layar</span>
+                        <i class="fas fa-chevron-down spec-chevron"></i>
+                    </button>
+                    <div class="spec-group-body">
+                        <div class="spec-item"><span class="spec-label">Storage</span><span class="spec-value">SSD 256 GB – 1 TB NVMe</span></div>
+                        <div class="spec-item"><span class="spec-label">Ukuran Layar</span><span class="spec-value">13″ PixelSense Flow Touchscreen</span></div>
+                        <div class="spec-item"><span class="spec-label">Resolusi</span><span class="spec-value">2880 × 1920 (2.8K) / 2496 × 1664</span></div>
+                    </div>
+                </div>
+
+                <div class="spec-group">
+                    <button class="spec-group-header" onclick="toggleGroup(this)">
+                        <span class="spec-group-icon"><i class="fas fa-plug"></i></span>
+                        <span class="spec-group-title">Konektivitas &amp; Port</span>
+                        <i class="fas fa-chevron-down spec-chevron"></i>
+                    </button>
+                    <div class="spec-group-body">
+                        <div class="spec-item"><span class="spec-label">Port</span><span class="spec-value">2× USB-C (Thunderbolt 4), Surface Connect</span></div>
+                        <div class="spec-item"><span class="spec-label">Konektivitas</span><span class="spec-value">WiFi 6E, Bluetooth 5.3</span></div>
+                        <div class="spec-item"><span class="spec-label">Sistem Operasi</span><span class="spec-value">Windows 11 Pro</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="https://wa.me/6285854542007?text=Saya%20tertarik%20dengan%20Microsoft%20Surface" class="btn-primary" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Hubungi Sales
+                </a>
+                <a href="https://wa.me/6285854542007?text=Saya%20ingin%20tanya%20spesifikasi%20Microsoft%20Surface" class="btn-secondary" target="_blank">
+                    Tanya Spesifikasi
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <section class="description">
+        <h2>Mengapa Microsoft Surface?</h2>
+        <p>Microsoft Surface adalah perangkat premium 2-in-1 yang menggabungkan <strong>performa laptop dengan fleksibilitas tablet</strong>. Dengan layar PixelSense touchscreen, desain magnesium yang elegan, dan integrasi penuh dengan Windows 11 — Surface adalah pilihan utama untuk eksekutif, kreator, dan profesional yang membutuhkan mobilitas tinggi tanpa mengorbankan performa.</p>
+    </section>
+
+    <section class="detail-section">
+        <div class="section-header">
+            <div class="section-eyebrow"><i class="fas fa-bolt"></i> Penggunaan Ideal</div>
+            <h2 class="section-title">Siap untuk Berbagai Kebutuhan</h2>
+            <p class="section-subtitle">Fleksibilitas Surface mencakup berbagai skenario penggunaan profesional.</p>
+        </div>
+        <div class="usecase-cards">
+            <div class="usecase-card">
+                <div class="uc-icon"><i class="fas fa-user-tie"></i></div>
+                <h4>Eksekutif Mobile</h4>
+                <p>Surface ringan dengan baterai tahan lama — ideal untuk direksi yang sering bepergian dan presentasi klien.</p>
+            </div>
+            <div class="usecase-card">
+                <div class="uc-icon"><i class="fas fa-palette"></i></div>
+                <h4>Kreator Konten</h4>
+                <p>Layar touchscreen dengan Surface Pen untuk desainer, ilustrator, dan editor yang bekerja secara mobile.</p>
+            </div>
+            <div class="usecase-card">
+                <div class="uc-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                <h4>Pendidikan Premium</h4>
+                <p>Fleksibilitas 2-in-1 untuk pembelajaran interaktif di kampus dan institusi pendidikan modern.</p>
+            </div>
+            <div class="usecase-card">
+                <div class="uc-icon"><i class="fas fa-building"></i></div>
+                <h4>Enterprise</h4>
+                <p>Keamanan enterprise dengan Windows 11 Pro, BitLocker, dan manajemen perangkat untuk perusahaan.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="conclusion-section">
+        <div class="section-header">
+            <div class="section-eyebrow"><i class="fas fa-star"></i> Siap Bertransformasi</div>
+            <h2 class="section-title">Tingkatkan Mobilitas Tim Anda</h2>
+            <p class="section-subtitle">Dapatkan Microsoft Surface dengan penawaran terbaik dan dukungan teknis penuh dari tim Askarindo.</p>
+        </div>
+        <div class="conclusion-card">
+            <div class="conclusion-card-left">
+                <div class="conclusion-icon"><i class="fas fa-ruler-combined"></i></div>
+                <div class="conclusion-card-text">
+                    <h3>Butuh rekomendasi model Surface?</h3>
+                    <p>Tim Askarindo siap merekomendasikan <strong>model dan aksesori terbaik</strong> sesuai kebutuhan mobilitas Anda.</p>
+                </div>
+            </div>
+            <div class="conclusion-card-right">
+                <a href="https://wa.me/6285854542007?text=Saya%20tertarik%20dengan%20Microsoft%20Surface" target="_blank" class="conclusion-cta"><i class="fab fa-whatsapp"></i> Konsultasi Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="related">
+        <div class="section-header">
+            <div class="section-eyebrow"><i class="fas fa-th-large"></i> Produk Lainnya</div>
+            <h2 class="section-title">Laptop &amp; Perangkat Lainnya</h2>
+            <p class="section-subtitle">Jelajahi pilihan komputasi lainnya dari Askarindo.</p>
+        </div>
+        <div class="related-grid">
+            <a href="lap_Acer.html" class="related-item">
+                <div class="rel-img-wrap">
+                    <img src="https://via.placeholder.com/600x400?text=Acer+Laptop" alt="Acer Laptops">
+                </div>
+                <div class="rel-body">
+                    <span class="rel-brand">Acer</span>
+                    <h3>Acer Laptops</h3>
+                    <p class="rel-desc">Solusi komputasi handal dari Acer untuk berbagai kebutuhan bisnis dan edukasi.</p>
+                    <span class="rel-cta">Lihat Produk <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="lap_asus.html" class="related-item">
+                <div class="rel-img-wrap">
+                    <img src="https://via.placeholder.com/600x400?text=ASUS+Laptop" alt="ASUS Laptops">
+                </div>
+                <div class="rel-body">
+                    <span class="rel-brand">ASUS</span>
+                    <h3>ASUS Laptops</h3>
+                    <p class="rel-desc">Performa tinggi dari ASUS — Vivobook, Zenbook, ExpertBook untuk produktivitas maksimal.</p>
+                    <span class="rel-cta">Lihat Produk <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="lap_Axioo.html" class="related-item">
+                <div class="rel-img-wrap">
+                    <img src="https://via.placeholder.com/600x400?text=Axioo+Laptop" alt="Axioo Laptops">
+                </div>
+                <div class="rel-body">
+                    <span class="rel-brand">Axioo</span>
+                    <h3>Axioo Laptops</h3>
+                    <p class="rel-desc">Laptop TKDN buatan dalam negeri dengan kualitas global untuk pendidikan & pemerintah.</p>
+                    <span class="rel-cta">Lihat Produk <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <footer></footer>
+
+    <div class="wa-wrapper">
+        <div class="wa-bubble">Order &amp; Konsultasi via WhatsApp</div>
+        <a href="https://wa.me/6285854542007" target="_blank" rel="noopener" class="wa-float"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/product-detail.js"></script>
+</body>
+</html>
+
+
+
